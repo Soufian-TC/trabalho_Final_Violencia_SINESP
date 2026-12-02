@@ -82,3 +82,13 @@ Fonte: Ministério da Justiça e Segurança Pública, [Base de Dados e Notas Met
 ## Limitações
 
 Sessenta observações mensais limitam a potência dos testes. A comparação entre UFs é feita em números absolutos, sem normalização populacional. A base não contém variáveis socioeconômicas, climáticas ou de efetivo policial, e os critérios de registro variam entre UFs. Os intervalos de previsão são largos (cerca de 30 vítimas por mês), o que limita o uso das projeções para decisões mês a mês.
+
+## Nota
+
+Este trabalho contou com o apoio de uma IA (Claude, Anthropic) para:
+- a revisão do notebook e deste README;
+- a depuração de trechos do código de análise;
+- a tradução de conteúdos para o português;
+- a melhoria estética dos gráficos em Matplotlib (paletas, layout, legibilidade).
+
+As escolhas metodológicas, a interpretação dos resultados e as conclusões são de inteira responsabilidade dos autores.
