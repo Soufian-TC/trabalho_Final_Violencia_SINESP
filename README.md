@@ -2,6 +2,8 @@
 
 Trabalho final de Análise Exploratória de Dados: investigação orientada por dados sobre a tendência, a sazonalidade e a associação com indicadores de repressão policial das vítimas de homicídio doloso em Santa Catarina, com base no Sinesp/VDE (Ministério da Justiça e Segurança Pública).
 
+**Autores:** Lucas Guidet e Soufian Lebbat. Disciplina de Análise Exploratória de Dados, dezembro de 2026.
+
 ## Pergunta de pesquisa
 
 A série mensal de vítimas de homicídio doloso em Santa Catarina entre 2021 e 2025 apresenta tendência e sazonalidade identificáveis? Em que medida a apreensão de armas de fogo e as ocorrências de tráfico de drogas se associam a essa evolução?
@@ -74,8 +76,9 @@ Fonte: Ministério da Justiça e Segurança Pública, [Base de Dados e Notas Met
 - Testes de hipóteses (t de Welch ou Mann-Whitney) com tamanho de efeito e intervalo de confiança por bootstrap.
 - Regressão linear com tendência, variáveis dummies mensais e covariáveis policiais defasadas; diagnóstico por VIF, Durbin-Watson, Breusch-Pagan e Jarque-Bera.
 - Validação cronológica (teste em 2025 e janela expansiva) contra os modelos ingênuo e ingênuo sazonal, com MAE, RMSE e MAPE.
-- Simulações condicionais para 2026 e índice de risco sazonal.
+- Intervalos de previsão de 95% para o teste de 2025 e para as projeções de 2026.
+- Três cenários "e se...?": tendência prolongada ou estabilizada em 2026, aumento de 20% nas apreensões de armas e no tráfico (simulação associativa) e índice de risco sazonal.
 
 ## Limitações
 
-Sessenta observações mensais limitam a potência dos testes. A comparação entre UFs é feita em números absolutos, sem normalização populacional. A base não contém variáveis socioeconômicas, climáticas ou de efetivo policial, e os critérios de registro variam entre UFs. As previsões e cenários são pontuais, sem intervalos de previsão.
+Sessenta observações mensais limitam a potência dos testes. A comparação entre UFs é feita em números absolutos, sem normalização populacional. A base não contém variáveis socioeconômicas, climáticas ou de efetivo policial, e os critérios de registro variam entre UFs. Os intervalos de previsão são largos (cerca de 30 vítimas por mês), o que limita o uso das projeções para decisões mês a mês.
